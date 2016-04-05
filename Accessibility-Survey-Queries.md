@@ -15,6 +15,5 @@
 - Signage
 - The Voting Area
 
-
 # Answers
 Column "answer" may have context-specific information. For the answers "Yes", "No", and "N/A", this capitalization scheme appears to be guaranteed.
