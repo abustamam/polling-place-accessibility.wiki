@@ -1,3 +1,7 @@
+[SACVOTE](https://itunes.apple.com/us/app/sacvote/id643344656?mt=8), the official mobile app for county voters, queries a google fusion table to determine a voter's polling place ID and mail voting status, then queries a second google fusion table to retrieve the address of a polling place given its ID.
+
+Those tables have been duplicated for testing this app, and are used in the following queries.
+
 Finding the polling place ID for a registered voter:
 
 ```js
